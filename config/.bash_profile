@@ -68,12 +68,12 @@ port() {
 
 Check TCP port connectivity
 Usage: port <port> [host]
-Default host is localhost
+Default host is 127.0.0.1
 
 EOT
     return 0
   }
-  local port=$1 host=${2:-localhost}
+  local port=$1 host=${2:-127.0.0.1}
   if [ "${port-0}" -eq "${port-1}" ] 2> /dev/null; then
     nc -zv -w1 "$host"  "$port" 2>&1 | \
       head -n2 | tail -n1  | colrm 1 6

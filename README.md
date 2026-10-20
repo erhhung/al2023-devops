@@ -1,6 +1,6 @@
 # [al2023-devops](https://github.com/erhhung/al2023-devops)
 
-Multi-arch (x86_64/amd64 and aarch64/arm64) Docker image based on **Amazon Linux 2023** for DevOps use cases on AWS, such as CI/CD pipelines and manual admininistration of EKS workloads, including **interactive shell usage**.
+Multi-platform (amd64 and arm64) Docker image based on **Amazon Linux 2023** for DevOps and development use cases on AWS and in a homelab, such as CI/CD pipelines, dev container, and administration of Kubernetes workloads, including **interactive shell usage**.
 
 ## Bundled Tools
 
@@ -13,7 +13,7 @@ Includes the following components:
   - [pnpm](https://pnpm.io/)
 - [Java 26](https://docs.aws.amazon.com/corretto/latest/corretto-26-ug)
   - [Maven](https://maven.apache.org/)
-- [Go 1.26](https://go.dev/dl)
+- [Go 1.27](https://go.dev/dl)
 - [Bazel](https://github.com/bazelbuild/bazelisk)
   - [Buildtools](https://github.com/bazelbuild/buildtools) for Bazel
 - [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide)

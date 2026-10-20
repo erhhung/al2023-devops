@@ -140,7 +140,7 @@ RUN --mount=type=bind,source=scripts/install/helpers.sh,target=/mnt/helpers.sh \
   --mount=type=tmpfs,target=/tmp . /mnt/helpers.sh && /mnt/install.sh && \
   strip_bins /usr/local/bin
 
-# install Go 1.26
+# install Go 1.27
 RUN --mount=type=bind,source=scripts/install/helpers.sh,target=/mnt/helpers.sh \
   --mount=type=bind,source=scripts/install/go.sh,target=/mnt/install.sh \
   --mount=type=tmpfs,target=/tmp . /mnt/helpers.sh && /mnt/install.sh && \
