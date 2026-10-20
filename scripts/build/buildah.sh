@@ -8,11 +8,11 @@ set -euxo pipefail
 
 cd /tmp
 # https://github.com/containers/buildah/tree/main/install.md#building-from-scratch
-dnf install -y golang go-md2man glib2-devel \
-  gpgme-devel libassuan-devel libseccomp-devel
+dnf install -y golang go-md2man glib2-devel gpgme-devel \
+  btrfs-progs-devel libassuan-devel libseccomp-devel
 
-# Amazon Linux doesn't have btrfs-progs-devel
-# package, so we need to build it from source
+# Amazon Linux may not have btrfs-progs-devel
+# package, so build it from source if missing
 command -v btrfs &> /dev/null || (
 
   # install the python-devel package

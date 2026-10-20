@@ -49,10 +49,14 @@ curl -fsSLo crun "$REL/download/$VER/crun-$VER-linux-$ARCH"
 chmod +x crun && mv crun /usr/local/bin
 crun --version
 
-# install containers-common package from Fedora
+# install containers-common package from Fedora because
+# it's not available from the Amazon package repository
+dnf -y install container-selinux # dependency
 rpm -i "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Everything/$(
           uname -m)/os/Packages/c/containers-common-0.64.2-1.fc43.noarch.rpm" \
     --nosignature
+dnf clean all
+rm -rf /var/log/* /var/cache/dnf
 
 # use the vfs storage driver to avoid "overlay is not supported
 # over overlayfs" error in an already containerized environment;

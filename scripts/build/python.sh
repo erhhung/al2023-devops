@@ -2,6 +2,7 @@
 
 # shellcheck disable=SC2148 # Tips depend on target shell
 
+# https://www.python.org/downloads/source
 VER=3.14
 echo "::group::Build Python $VER"
 trap 'echo "::endgroup::"' EXIT

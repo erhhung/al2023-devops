@@ -8,10 +8,10 @@ set -euxo pipefail
 
 cd /tmp
 # https://github.com/containers/skopeo/tree/main/install.md#building-from-source
-dnf install -y golang gpgme-devel libassuan-devel
+dnf install -y golang gpgme-devel btrfs-progs-devel libassuan-devel
 
-# Amazon Linux doesn't have btrfs-progs-devel
-# package, so we need to build it from source
+# Amazon Linux may not have btrfs-progs-devel
+# package, so build it from source if missing
 command -v btrfs &> /dev/null || (
 
   # install the python-devel package
