@@ -27,7 +27,7 @@ RUN --mount=type=bind,source=scripts/build/moreutils.sh,target=/mnt/build.sh \
 RUN --mount=type=bind,source=scripts/build/jo.sh,target=/mnt/build.sh \
   --mount=type=tmpfs,target=/tmp /mnt/build.sh
 
-# build Python 3.14: https://www.build-python-from-source.com/
+# build Python 3.15: https://www.build-python-from-source.com/
 RUN --mount=type=bind,source=scripts/build/python.sh,target=/mnt/build.sh \
   --mount=type=tmpfs,target=/tmp /mnt/build.sh
 
@@ -124,7 +124,7 @@ ENV PNPM_HOME="$XDG_DATA_HOME/pnpm"
 ENV PNPM_STORE_DIR="$PNPM_HOME/store"
 ENV PATH="$PATH:$PNPM_HOME/bin"
 
-# install Node.js 24
+# install Node.js 26
 RUN --mount=type=bind,source=scripts/install/helpers.sh,target=/mnt/helpers.sh \
   --mount=type=bind,source=scripts/install/node.sh,target=/mnt/install.sh \
   --mount=type=tmpfs,target=/tmp . /mnt/helpers.sh && /mnt/install.sh && \

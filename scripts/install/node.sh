@@ -2,12 +2,12 @@
 
 # shellcheck disable=SC2148 # Tips depend on target shell
 
-echo "::group::Install Node.js 24"
+echo "::group::Install Node.js 26"
 trap 'echo "::endgroup::"' EXIT
 set -euxo pipefail
 
 # https://nodesource.com/products/distributions
-curl -fsSL https://rpm.nodesource.com/setup_24.x | bash -
+curl -fsSL https://rpm.nodesource.com/setup_26.x | bash -
 # pnpm requires `libatomic.so.1`
 dnf install -y nodejs libatomic
 dnf clean all

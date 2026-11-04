@@ -25,6 +25,14 @@ for tool in buildifier buildozer; do
 done
 buildifier -version
 
+# install GitHub CLI:
+# https://github.com/cli/cli/tree/trunk/docs/install_linux.md#dnf4
+dnf config-manager --add-repo https://cli.github.com/packages/rpm/gh-cli.repo
+dnf install -y gh
+dnf clean all
+rm -rf /var/log/* /var/cache/dnf
+gh --version
+
 # install Delta: https://github.com/dandavison/delta
 REL="https://github.com/dandavison/delta/releases"
 VER=$(curl -ILs "$REL/latest" | sed -En 's/^location:.+\/tag\/(.+)\r$/\1/p')

@@ -14,6 +14,8 @@ ARCH=$(uname -m | sed -e 's/aarch64/arm64/' -e 's/x86_64/amd64/')
 # save the exact Amazon Linux release version
 rpm -q system-release | sed -En 's/^.+-(2023.+)-.+$/\1/p' > /etc/dnf/vars/releasever
 dnf check-update
+# enable commands like: dnf config-manager --add-repo ...
+dnf install -y 'dnf-command(config-manager)'
 
 # install common utilities (procps provides "free" command)
 # perl-IPC-Run and perl-Time-HiRes are required by moreutils

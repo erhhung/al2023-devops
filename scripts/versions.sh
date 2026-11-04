@@ -89,6 +89,7 @@ setver envsubst '$(v=(`envsubst --version | head -1`); echo ${v[-1]})'
 setver find '$(v=(`find --version | head -1`); echo ${v[-1]})'
 setver free '$(v=(`free --version`); echo ${v[-1]})'
 setver gcc '$(v=(`gcc --version`); echo ${v[2]})'
+setver gh '$(v=(`gh --version`); echo ${v[2]})'
 setver git '$(v=(`git version`); echo ${v[2]})'
 setver go '$(v=(`go version`); echo ${v[2]#go})'
 # https://github.com/hairyhenderson/gomplate/issues/2613

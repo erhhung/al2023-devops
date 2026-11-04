@@ -3,7 +3,7 @@
 # shellcheck disable=SC2148 # Tips depend on target shell
 
 # https://www.python.org/downloads/source
-VER=3.14
+VER=3.15
 echo "::group::Build Python $VER"
 trap 'echo "::endgroup::"' EXIT
 set -euxo pipefail

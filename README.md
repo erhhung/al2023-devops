@@ -5,11 +5,11 @@ Multi-platform (amd64 and arm64) Docker image based on **Amazon Linux 2023** for
 ## Bundled Tools
 
 Includes the following components:
-- [Python 3.14](https://www.python.org/)
+- [Python 3.15](https://www.python.org/)
   - [Poetry](https://python-poetry.org/)
   - [pipx](https://pipx.pypa.io/)
   - [uv](https://docs.astral.sh/uv)
-- [Node.js 24](https://nodejs.org/)
+- [Node.js 26](https://nodejs.org/)
   - [pnpm](https://pnpm.io/)
 - [Java 26](https://docs.aws.amazon.com/corretto/latest/corretto-26-ug)
   - [Maven](https://maven.apache.org/)
@@ -24,6 +24,7 @@ Includes the following components:
   [OpenTofu](https://opentofu.org/docs/intro)
 - [Ansible](https://docs.ansible.com/) and
   [AWX CLI](https://legacy-controller-docs.ansible.com/automation-controller/latest/html/controllercli/usage.html)
+- [GitHub CLI](https://cli.github.com/)
 - [Docker CLI](https://www.docker.com/products/cli)
   - [BuildX](https://github.com/docker/buildx)
   - [Compose](https://docs.docker.com/compose)
