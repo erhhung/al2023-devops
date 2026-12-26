@@ -22,8 +22,11 @@ uv -V
 /usr/local/bin/pip3 install --no-cache-dir --root-user-action=ignore pipx
 pipx --version
 
-# install Pygments and ansitable
-pip3 install --no-cache-dir --root-user-action=ignore colored \
-  pygments ansitable
+# Supervisor: https://supervisord.org
+#   Pygments: https://pygments.org
+#  ansitable: https://github.com/petercorke/ansitable
+pip3 install --no-cache-dir --root-user-action=ignore \
+  supervisor colored pygments ansitable
 rm -rf /root/.cache
+supervisord --version
 pygmentize -V
